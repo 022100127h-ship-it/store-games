@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoGames Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎮 VideoGames Store</h1>
+        <p>Tu tienda de videojuegos favorita</p>
+    </header>
+
+    <main>
+        <section class="catalogo">
+            <h2>Catálogo de Juegos</h2>
+            <div class="juegos-grid">
+
+                <div class="juego-card" onclick="mostrarInfo('kof')">
+                    <img src="img/kof.jpg" alt="King of Fighters">
+                    <p>King of Fighters</p>
+                </div>
+
+                <div class="juego-card" onclick="mostrarInfo('re2')">
+                    <img src="img/re2.jpg" alt="Resident Evil 2">
+                    <p>Resident Evil 2</p>
+                </div>
+
+                <div class="juego-card" onclick="mostrarInfo('pokemon')">
+                    <img src="img/pokemon.jpg" alt="Pokemon Leyendas ZA">
+                    <p>Pokémon Leyendas ZA</p>
+                </div>
+
+                <div class="juego-card" onclick="mostrarInfo('kirby')">
+                    <img src="img/kirby.jpg" alt="Kirby">
+                    <p>Kirby</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Tarjeta de descripción -->
+        <section class="descripcion-box" id="descripcion-box">
+            <button class="cerrar" onclick="cerrarInfo()">✕</button>
+            <img id="desc-img" src="" alt="">
+            <div class="desc-texto">
+                <h3 id="desc-titulo"></h3>
+                <p id="desc-texto"></p>
+                <span id="desc-genero" class="badge"></span>
+                <span id="desc-anio" class="badge"></span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 VideoGames Store — Administración de Servicios de Red</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
